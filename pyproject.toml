@@ -1,0 +1,5 @@
+[project]
+name = "bevfusion-simplified"
+version = "0.1.0"
+description = "Clean PyTorch reimplementation of BEVFusion"
+requires-python = ">=3.11"
